@@ -1,0 +1,2 @@
+# Simple-Dirb.py
+DISCLAIMER: USE LEGALLY
